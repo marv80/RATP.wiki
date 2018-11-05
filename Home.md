@@ -49,7 +49,7 @@ After deciding on our project, the next step that came naturally was the choice 
 
 Before further researches on technical solutions we thought about our problem-solving approach. 
 
-(like Sun-Tzu has said in the art of war:
+Like Sun-Tzu has said in the art of war:
 > “If you know the enemy and know yourself, you need not fear the result of a hundred battles. If you know yourself but not the enemy, for every victory gained you will also suffer a defeat. If you know neither the enemy nor yourself, you will succumb in every battle.”
 
 And that’s the way we’re going to process during this project using the Divide and conquer method; breaking the problem into smaller ones, understanding them, solving them and using those answers to solve the bigger problem. 
