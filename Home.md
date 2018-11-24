@@ -22,7 +22,11 @@ The project will be divided in different Sub-parts.
 
 1. [Facing Shortest Path Problem](https://github.com/marv80/RATP/wiki/Shortest-Path)
 
-2. [The App](https://github.com/marv80/RATP/wiki/NavEco-App)
+2. [Dijkstra's Algorithm](https://github.com/marv80/RATP/wiki/Dijkstra)
+
+3. [RAPTOR Algorithm](https://github.com/marv80/RATP/wiki/Raptor)
+
+4. [The App](https://github.com/marv80/RATP/wiki/NavEco-App)
 
 
 ***
