@@ -39,7 +39,7 @@ BONUS, Since we’re going to implement a non-graph-based algorithm, we will try
 In the following pages, you will learn more about our two choices of algorithms.
 
 
-## Different algorithms 
+
 
 
 
