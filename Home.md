@@ -2,7 +2,7 @@
 
 ## The Project 
 
-Your time is very precious, you want to travel fast while adopting a sustainable and initiative. 
+Your time is very precious, you want to travel fast while adopting a sustainable initiative. 
 
 You deserve the most efficient and eco-friendly application on the market and that’s what Nav**Eco** is.
 The aim of RATP public transport app is not only to  allow users to navigate throw Ile-de-France but also to do it as fast as possible thanks to the best choice of algorithm. 
@@ -26,7 +26,9 @@ The project will be divided in different Sub-parts.
 
 3. [RAPTOR Algorithm](https://github.com/marv80/RATP/wiki/Raptor)
 
-4. [The App](https://github.com/marv80/RATP/wiki/NavEco-App)
+4. [A* Algorithm](https://github.com/marv80/RATP/wiki/A*-is-born)
+
+5. [The App](https://github.com/marv80/RATP/wiki/NavEco-App)
 
 
 ***
@@ -45,7 +47,7 @@ https://developers.google.com/transit/gtfs/reference/?hl=fr
 The paradigm that we chose is an eco-responsible / cultural one. On top of the different transportation and multi-modal transport management, our application will propose different services like velib' and interesting pedestrian walks in Paris. It will also indicate the different places were you can buy tickets. 
 
 
-The main problem that we are currently facing is a classical one in the algorithm world; the shortest path algorithm.
+The main problem that we are currently facing is a classical one in the algorithm world: the shortest path algorithm.
 
 ## Approach  
 
