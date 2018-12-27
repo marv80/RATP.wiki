@@ -1,9 +1,9 @@
 # A* is born
 
 
-A* is n algorithm that has for 
 
-![A* Wiki gif](https://github.com/marv80/RATP/blob/Astar-implemetation/images/Astar_progress_animation.gif)
+![astar_progress_animation](https://user-images.githubusercontent.com/44749109/50484773-9818ab80-09f2-11e9-8b76-af3dcf392bf4.gif)
+
 
 # Why A* was born?
 
