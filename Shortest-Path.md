@@ -30,7 +30,7 @@ We have worked on the problems that we can handle during our project. We are usi
 
 ## Graph Representation 
 
-We chose to start by practicing Dijkstra algorithm and the Raptor one on 2 sets of data:
+We chose to start by practicing Dijkstra algorithm and the A* one on 2 sets of data:
 *	A set composed by ourselves with the same format as the RATP data but with only 5 simple lines that we can associate to an oriented graph.
 *	Another set of data which is composed of some metro, train and bus lines to be sure that the algorithm is able to give us the best answer according to the Multi-modal aspect of the problem. 
 
